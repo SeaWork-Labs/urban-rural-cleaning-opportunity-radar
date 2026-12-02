@@ -1,0 +1,23 @@
+version: "3.1.1"
+display_name: 保标·城乡保洁商机雷达
+display_name_en: Urban-Rural Cleaning Opportunity Radar
+short_description: 检索城乡环卫一体化、乡镇与村庄保洁服务采购线索，区分服务、设备和工程项目。
+description: 检索城乡环卫一体化、村镇道路清扫保洁、农村环境卫生保洁及生活垃圾收运等服务采购意向和招标公告，默认全国近30天第1页10条；保留原文来源，区分服务合同与设备、工程采购，不把关键词命中等同确定商机、投标资格或中标机会。
+default_prompt: 使用 $urban-rural-cleaning-opportunity-radar 查询城乡保洁服务采购线索，默认全国近30天第1页10条，区分保洁运营服务与设备/工程采购并保留来源。
+examples_zh:
+- 查全国近30天城乡保洁服务采购线索，先看第1页，关注城乡环卫一体化、农村环境卫生保洁和道路清扫保洁，保留原文链接。
+- 查河南近30天农村生活垃圾收运及村庄保洁服务项目，区分纯服务、设备采购和服务设备混合项目，并标注待核验项。
+- 分析重庆近6个月乡镇及城乡一体化保洁招标线索，说明检索词、实际样本页数和服务范围证据，不推断资格。
+examples_en:
+- Find nationwide urban-rural cleaning service procurement leads from the past 30
+  days, starting with page one and preserving source links.
+- Find Henan tenders for rural waste collection and village cleaning services from
+  the past 30 days; distinguish service-only, equipment-only, and mixed procurements.
+- Analyze township and integrated urban-rural cleaning tenders in Chongqing over the
+  past six months, disclosing keywords, sampled pages, and service-scope evidence.
+interface:
+  display_name: 保标·城乡保洁商机雷达
+  short_description: 检索城乡环卫一体化、乡镇与村庄保洁服务采购线索，区分服务、设备和工程项目。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $urban-rural-cleaning-opportunity-radar 查询城乡保洁服务采购线索，默认全国近30天第1页10条，区分保洁运营服务与设备/工程采购并保留来源。
